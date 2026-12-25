@@ -9,64 +9,65 @@
 body{background:#050816;color:#fff;overflow-x:hidden}
 .stars{position:fixed;inset:0;background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(2px 2px at 85% 70%,#ffe9a8,transparent),radial-gradient(1px 1px at 40% 80%,#fff,transparent),radial-gradient(1px 1px at 10% 65%,#9fd8ff,transparent);opacity:.8;pointer-events:none}
 .wrap{max-width:1100px;margin:auto;padding:24px;position:relative}
-nav{display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:26px;font-weight:900}.logo span{color:#ffc933}
-.btn{background:#ffc933;color:#111;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;display:inline-block;box-shadow:0 10px 30px #ffc93355}
-.hero{text-align:center;padding:70px 0 40px}
-.astro{font-size:120px;animation:float 3.5s ease-in-out infinite;filter:drop-shadow(0 25px 25px #000)}
-@keyframes float{50%{transform:translateY(-22px) rotate(-4deg)}}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:10px}
+.logo{font-size:22px;font-weight:900;white-space:nowrap;display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none}
+.logo span{color:#ffc933}
+.logo img{width:38px;height:38px;object-fit:contain}
+.btn{background:#ffc933;color:#111;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;display:inline-block;box-shadow:0 10px 30px #ffc93355;white-space:nowrap}
+.hero{text-align:center;padding:50px 0 40px}
+.astro{width:240px;max-width:75vw;animation:float 3.5s ease-in-out infinite;filter:drop-shadow(0 25px 25px #000)}
+@keyframes float{50%{transform:translateY(-18px) rotate(-2deg)}}
 h1{font-size:clamp(42px,8vw,76px);line-height:1.05}
 h1 span{color:#ffc933}
 .sub{color:#b9c4e6;font-size:19px;max-width:640px;margin:20px auto 30px;line-height:1.6}
 .badge{display:inline-block;border:1px solid #3b4a7a;background:#101736;padding:8px 16px;border-radius:999px;color:#9fd8ff;margin-bottom:22px}
-.chat{max-width:430px;margin:45px auto;background:#0d1330cc;border:1px solid #2a3766;border-radius:26px;padding:20px;text-align:left;backdrop-filter:blur(10px)}
-.msg{background:#1a2450;padding:13px 16px;border-radius:16px;margin:10px 0;line-height:1.5}
-.me{background:#ffc933;color:#111;margin-left:60px;font-weight:700}
+.cover{width:380px;max-width:92vw;margin-top:40px;border-radius:24px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:45px 0}
-.card{background:#0d1330cc;border:1px solid #2a3766;border-radius:24px;padding:26px;transition:.25s}
-.card:hover{transform:translateY(-6px) rotate(-.5deg);border-color:#ffc933}
-.card .ico{font-size:42px}.card h3{margin:14px 0 8px}.card p{color:#b9c4e6;line-height:1.6}
+.card{background:#0d1330cc;border:2px solid #2a3766;border-radius:24px;padding:26px;transition:.25s}
+.card:hover,.card:active{transform:translateY(-6px) rotate(-.5deg);border:3px solid #ffc933;box-shadow:0 0 0 2px #ffc933,0 15px 35px #ffc93333}
+.card h3{margin:14px 0 8px}.card p{color:#b9c4e6;line-height:1.6}
+.ico{width:72px;height:72px;background:url('ikon.png');background-size:300% 300%;mix-blend-mode:lighten}
+.i1{background-position:0% 0%}.i2{background-position:50% 0%}.i3{background-position:100% 0%}
+.i4{background-position:0% 50%}.i5{background-position:50% 50%}.i6{background-position:100% 50%}
+.i7{background-position:0% 100%}.i8{background-position:50% 100%}.i9{background-position:100% 100%}
 code{background:#1a2450;color:#ffc933;padding:2px 7px;border-radius:7px}
 h2{text-align:center;font-size:38px;padding-top:35px}
 .cta{text-align:center;padding:60px 20px}
+.cta img{width:200px;max-width:60vw}
 footer{text-align:center;color:#7783a8;padding:30px;line-height:2}
 footer a{color:#ffc933;font-weight:800;text-decoration:none}
 </style>
 </head>
 <body><div class="stars"></div><div class="wrap">
-<div class="logo"><img src="logo.jpg" style="width:44px;vertical-align:middle;margin-right:6px">Dompet<span>Bos</span></div>
-<a class="btn" href="https://t.me/rekap_uang_bulanan_bot">Mulai Gratis</a></nav>
+<nav>
+<a class="logo" href="#"><img src="logo.png" alt="DompetBos">Dompet<span>Bos</span></a>
+<a class="btn" href="https://t.me/rekap_uang_bulanan_bot">Mulai Gratis</a>
+</nav>
 
 <section class="hero">
 <div class="badge">🤖 Berbasis AI • Bot Telegram</div>
-<div class="astro">👨‍🚀</div>
+<br><img class="astro" src="astronot.png" alt="Astronot robot DompetBos">
 <h1>Keuanganmu,<br>terbang bareng <span>AI.</span></h1>
 <p class="sub">Cukup chat atau kirim foto struk. DompetBos yang catat, hitung, dan ingetin. Kamu tinggal jadi Bosnya.</p>
 <a class="btn" href="https://t.me/rekap_uang_bulanan_bot">🚀 Buka di Telegram</a>
-
-<div class="chat">
-<div class="msg me">📸 foto struk Indomaret</div>
-<div class="msg">Bentar Bos, lagi kubaca struknya... 🔍<br><br>✅ Tercatat keluar <b>Rp 87.500</b><br>Kategori: jajan</div>
-<div class="msg me">/keluar 50rb bensin</div>
-<div class="msg">✅ Keluar Rp 50.000 buat bensin Bos.<br>⚠️ Budget transport udah 80%, sisa Rp 100.000 lagi.</div>
-</div>
+<br><img class="cover" src="cover.png" alt="Contoh chat DompetBos">
 </section>
 
 <h2>Fitur andalan Bos</h2>
 <section class="grid">
-<div class="card"><div class="ico">📸</div><h3>AI Baca Struk &amp; TF</h3><p>Kirim foto struk belanja atau bukti transfer, AI baca sendiri nominal, kategori, dan ini uang masuk atau keluar.</p></div>
-<div class="card"><div class="ico">💸</div><h3>Catat Sekilat Chat</h3><p><code>/keluar 50rb jajan</code> atau <code>/masuk 3jt gaji</code>. Pakai rb, k, jt, bebas Bos.</p></div>
-<div class="card"><div class="ico">📊</div><h3>Rekap &amp; Grafik</h3><p>Saldo, riwayat, rekap harian sampai bulanan, plus grafik pengeluaran per kategori.</p></div>
-<div class="card"><div class="ico">🎯</div><h3>Budget Anti Jebol</h3><p>Set batas per kategori, misal <code>/budget jajan 500rb</code>. Diingetin pas 80%, diteriakin pas jebol.</p></div>
-<div class="card"><div class="ico">🏦</div><h3>Target Nabung</h3><p><code>/target hp 3jt</code>, terus nabung lewat catatan masuk. Progress-nya kelihatan terus.</p></div>
-<div class="card"><div class="ico">📤</div><h3>Export Laporan</h3><p>Unduh semua transaksi jadi Excel, CSV, atau PDF. Per bulan juga bisa.</p></div>
-<div class="card"><div class="ico">🔔</div><h3>Diingetin Tiap Malam</h3><p>Jam 9 malam dikirim ringkasan hari ini, atau diingetin kalau belum catat apa-apa.</p></div>
-<div class="card"><div class="ico">📅</div><h3>Rekap Otomatis</h3><p>Pilih tanggalnya, rekap bulanan dikirim sendiri jam 7 pagi. Gak usah minta.</p></div>
-<div class="card"><div class="ico">🔍</div><h3>Cari &amp; Beres-Beres</h3><p>Cari transaksi dari kategorinya, hapus yang salah catat, sampai reset per tanggal atau per bulan.</p></div>
+<div class="card"><div class="ico i1"></div><h3>AI Baca Struk &amp; TF</h3><p>Kirim foto struk belanja atau bukti transfer, AI baca sendiri nominal, kategori, dan ini uang masuk atau keluar.</p></div>
+<div class="card"><div class="ico i2"></div><h3>Catat Sekilat Chat</h3><p><code>/keluar 50rb jajan</code> atau <code>/masuk 3jt gaji</code>. Pakai rb, k, jt, bebas Bos.</p></div>
+<div class="card"><div class="ico i3"></div><h3>Rekap &amp; Grafik</h3><p>Saldo, riwayat, rekap harian sampai bulanan, plus grafik pengeluaran per kategori.</p></div>
+<div class="card"><div class="ico i4"></div><h3>Budget Anti Jebol</h3><p>Set batas per kategori, misal <code>/budget jajan 500rb</code>. Diingetin pas 80%, diteriakin pas jebol.</p></div>
+<div class="card"><div class="ico i5"></div><h3>Target Nabung</h3><p><code>/target hp 3jt</code>, terus nabung lewat catatan masuk. Progress-nya kelihatan terus.</p></div>
+<div class="card"><div class="ico i6"></div><h3>Export Laporan</h3><p>Unduh semua transaksi jadi Excel, CSV, atau PDF. Per bulan juga bisa.</p></div>
+<div class="card"><div class="ico i7"></div><h3>Diingetin Tiap Malam</h3><p>Jam 9 malam dikirim ringkasan hari ini, atau diingetin kalau belum catat apa-apa.</p></div>
+<div class="card"><div class="ico i8"></div><h3>Rekap Otomatis</h3><p>Pilih tanggalnya, rekap bulanan dikirim sendiri jam 7 pagi. Gak usah minta.</p></div>
+<div class="card"><div class="ico i9"></div><h3>Cari &amp; Beres-Beres</h3><p>Cari transaksi dari kategorinya, hapus yang salah catat, sampai reset per tanggal atau per bulan.</p></div>
 </section>
 
 <section class="cta">
-<div style="font-size:70px">🪙🚀</div>
+<img src="koin-roket.png" alt="Koin dan roket">
 <h2>Siap jadi Bos beneran?</h2>
 <p class="sub">Gratis, tanpa install aplikasi baru. Cukup Telegram yang udah ada di HP-mu.</p>
 <a class="btn" href="https://t.me/rekap_uang_bulanan_bot">Mulai Sekarang, Bos</a>
