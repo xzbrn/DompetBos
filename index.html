@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetBos, Catat Uang Semudah Chat</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
+  body{background:linear-gradient(180deg,#0d3460,#071e36 60%);color:#fff;text-align:center;min-height:100vh}
+  .hero{padding:44px 20px 10px}
+  .logo{width:190px;border-radius:26px;background:#fff;padding:10px;
+        box-shadow:0 0 45px rgba(245,179,1,.45)}
+  h1{font-size:38px;margin:22px 0 8px;letter-spacing:.5px}
+  h1 span{color:#f5b301}
+  .sub{color:#c7d6e6;max-width:400px;margin:0 auto 26px;line-height:1.55}
+  .btn{display:inline-block;background:linear-gradient(180deg,#ffc61a,#f5b301);
+       color:#0a2a4a;font-weight:800;padding:17px 36px;border-radius:999px;
+       text-decoration:none;font-size:18px;box-shadow:0 8px 24px rgba(245,179,1,.35)}
+  .btn:active{transform:scale(.97)}
+  .chat{background:rgba(4,20,38,.75);border:1px solid rgba(245,179,1,.25);
+        max-width:390px;margin:34px auto 6px;padding:20px;border-radius:22px;text-align:left}
+  .me{background:#f5b301;color:#0a2a4a;padding:11px 15px;border-radius:17px 17px 4px 17px;
+      margin:9px 0 9px auto;width:fit-content;font-weight:700}
+  .bot{background:#16406e;padding:11px 15px;border-radius:17px 17px 17px 4px;
+       margin:9px auto 9px 0;width:fit-content;line-height:1.45}
+  section{padding:34px 20px;max-width:760px;margin:auto}
+  h2{font-size:27px;margin-bottom:22px}
+  h2 span{color:#f5b301}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+  .card{background:linear-gradient(180deg,#16406e,#0f3159);border:1px solid rgba(255,255,255,.07);
+        border-radius:18px;padding:22px;text-align:left}
+  .icon{width:52px;height:52px;border-radius:14px;background:rgba(245,179,1,.16);
+        display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:13px}
+  .card b{color:#f5b301;display:block;margin-bottom:6px;font-size:17px}
+  .card p{color:#c7d6e6;font-size:14px;line-height:1.55}
+  footer{padding:30px 20px 38px;color:#8fa9c4;font-size:14px;line-height:1.7}
+  footer a{color:#f5b301;font-weight:800;text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img class="logo" src="logo.png" alt="DompetBos">
+  <h1>Dompet<span>Bos</span></h1>
+  <p class="sub">Catat uang masuk dan keluar semudah chat di Telegram. Gak perlu install aplikasi, gak perlu ribet.</p>
+  <a class="btn" href="https://t.me/rekap_uang_bulanan_bot">🚀 Mulai di Telegram</a>
+
+  <div class="chat">
+    <div class="me">/keluar 9rb bensin</div>
+    <div class="bot">Oke Bos, dicatet ✅<br>KELUAR - bensin: Rp 9.000</div>
+    <div class="me">/masuk 2.6jt gaji</div>
+    <div class="bot">Oke Bos, dicatet ✅<br>MASUK - gaji: Rp 2.600.000</div>
+  </div>
+</div>
+
+<section>
+  <h2>Fitur <span>Andalan</span></h2>
+  <div class="grid">
+    <div class="card"><div class="icon">📸</div><b>Foto Struk</b><p>Kirim foto struk, bot baca dan catat otomatis.</p></div>
+    <div class="card"><div class="icon">🎯</div><b>Budget &amp; Target</b><p>Atur budget per kategori dan target nabung, diingetin kalo hampir jebol.</p></div>
+    <div class="card"><div class="icon">📈</div><b>Grafik</b><p>Lihat pengeluaran per kategori dalam bentuk grafik.</p></div>
+    <div class="card"><div class="icon">📄</div><b>Export</b><p>Unduh rekap jadi PDF, Excel, atau CSV.</p></div>
+    <div class="card"><div class="icon">🗓️</div><b>Rekap Otomatis</b><p>Rekap bulan lalu dikirim sendiri tiap awal bulan.</p></div>
+    <div class="card"><div class="icon">👑</div><b>Bebas Kategori</b><p>Makan, bensin, jalan-jalan, semua bebas, gak dikunci.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Cara <span>Pakai</span></h2>
+  <div class="grid">
+    <div class="card"><div class="icon">1️⃣</div><b>Pencet Tombol</b><p>Tombol kuning di atas, langsung kebuka Telegram.</p></div>
+    <div class="card"><div class="icon">2️⃣</div><b>Ketik /start</b><p>Isi nama sekali aja, abis itu beres.</p></div>
+    <div class="card"><div class="icon">3️⃣</div><b>Langsung Catat</b><p>Contoh: /keluar 50rb makan nasi padang</p></div>
+  </div>
+  <br><br><a class="btn" href="https://t.me/rekap_uang_bulanan_bot">Gas, Cobain Gratis</a>
+</section>
+
+<footer>
+  Credit by DompetBos 👑<br>
+  Dibuat oleh <a href="https://instagram.com/xzbrn" target="_blank">@xzbrn</a>
+</footer>
+
+</body>
+</html>
