@@ -7,14 +7,14 @@
 <style>
 *{margin:0;box-sizing:border-box;font-family:system-ui,sans-serif}
 body{background:#050816;color:#fff;overflow-x:hidden}
-.stars{position:fixed;inset:0;background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(2px 2px at 85% 70%,#ffe9a8,transparent),radial-gradient(1px 1px at 40% 80%,#fff,transparent),radial-gradient(1px 1px at 10% 65%,#9fd8ff,transparent);opacity:.8;pointer-events:none}
-.meteor{position:fixed;top:-10%;width:3px;height:110px;border-radius:999px;background:linear-gradient(#fff,transparent);transform:rotate(35deg);opacity:0;pointer-events:none;animation:jatuh 4s linear infinite;z-index:0}
-.m1{left:85%;animation-delay:0s}
-.m2{left:65%;animation-delay:1.4s;height:80px}
-.m3{left:95%;animation-delay:2.6s;height:140px}
-.m4{left:45%;animation-delay:3.5s;height:70px}
-@keyframes jatuh{0%{transform:translate(0,0) rotate(35deg);opacity:0}10%{opacity:1}60%{opacity:1}100%{transform:translate(-55vw,120vh) rotate(35deg);opacity:0}}
-.wrap{max-width:1100px;margin:auto;padding:24px;position:relative}
+.stars{position:fixed;inset:0;background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(2px 2px at 85% 70%,#ffe9a8,transparent),radial-gradient(1px 1px at 40% 80%,#fff,transparent),radial-gradient(1px 1px at 10% 65%,#9fd8ff,transparent);opacity:.8;pointer-events:none;z-index:0}
+.meteor{position:fixed;top:-15%;width:5px;height:160px;border-radius:999px;background:linear-gradient(transparent,#9fd8ff88,#fff);filter:blur(1.5px) drop-shadow(0 0 8px #9fd8ff);opacity:0;pointer-events:none;animation:jatuh 5s linear infinite;z-index:0}
+.meteor::after{content:'';position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 18px 6px #9fd8ff}
+.m1{left:88%;animation-delay:0s}
+.m2{left:68%;animation-delay:1.8s;height:110px}
+.m3{left:97%;animation-delay:3.2s;height:190px}
+@keyframes jatuh{0%{transform:translate(0,0) rotate(35deg);opacity:0}8%{opacity:.9}55%{opacity:.9}75%,100%{transform:translate(-60vw,125vh) rotate(35deg);opacity:0}}
+.wrap{max-width:1100px;margin:auto;padding:24px;position:relative;z-index:1}
 nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:10px}
 .logo{font-size:22px;font-weight:900;white-space:nowrap;display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none}
 .logo span{color:#ffc933}
@@ -45,7 +45,7 @@ footer a{color:#ffc933;font-weight:800;text-decoration:none}
 </style>
 </head>
 <body><div class="stars"></div>
-<div class="meteor m1"></div><div class="meteor m2"></div><div class="meteor m3"></div><div class="meteor m4"></div>
+<div class="meteor m1"></div><div class="meteor m2"></div><div class="meteor m3"></div>
 <div class="wrap">
 <nav>
 <a class="logo" href="#"><img src="logo.png?v=2" alt="DompetBos">Dompet<span>Bos</span></a>
